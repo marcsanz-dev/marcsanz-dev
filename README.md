@@ -2,16 +2,21 @@
 
 Final-year **Computer Engineering** student at the **Universitat de Barcelona** (GPA 8.08/10), focused on **machine learning and algorithms**.
 
-- 🎓 **Bachelor's thesis:** a generic constraint-satisfaction (CSP) engine in Rust for 3D procedural generation (backtracking, AC-3, MRV).
+- 🦀 **Open-source tools in Rust:** faster replacements for two Python developer tools, checked against the originals and published on PyPI.
+- 🤝 **Merged into [pathspec](https://github.com/cpburnz/python-pathspec/pull/207):** a fix for .gitignore patterns that could hang the program.
+- 🎓 **Bachelor's thesis (in progress):** a constraint-satisfaction (CSP) engine in Rust that builds dungeons from modules and rules.
 - 🧱 **Minecraft mods:** 13 published, **215k+ downloads** on CurseForge & Modrinth.
+- 🤖 **How I work:** I define the requirements, the key decisions and the checks. Most of the code is written with AI (Claude Code).
 
 ### Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Absolute Order](https://github.com/marcsanz-dev/Absolute-Order-Mod) | Inventory mod with per-slot filters and a priority-based slot-assignment algorithm shared by shift-click, hoppers and auto-deposit. Fabric, NeoForge & Forge, Minecraft 1.12.2–26.x. ![Modrinth downloads](https://img.shields.io/modrinth/dt/absolute-order?label=downloads&color=2b7a3b) | Java · Gradle · Architectury · Mixin |
+| [djlint-rs](https://github.com/marcsanz-dev/djlint-rs) | Drop-in replacement for djLint, the HTML template linter and formatter. Compared with the original on every change. | Rust · Python |
+| [pathspec-rs](https://github.com/marcsanz-dev/pathspec-rs) | Rust engine for pathspec (.gitignore-style matching). Checked on 748 public repositories with no differences. | Rust · PyO3 · Python |
+| [Absolute Order](https://github.com/marcsanz-dev/Absolute-Order-Mod) | Inventory mod with per-slot filters and a priority-based slot-assignment algorithm. Fabric, NeoForge & Forge, Minecraft 1.12.2–26.x. ![Modrinth downloads](https://img.shields.io/modrinth/dt/absolute-order?label=Modrinth%20downloads&color=2b7a3b) | Java · Gradle · Mixin |
+| [CrossFit timer](https://github.com/marcsanz-dev/crossfit-box-timer) | Web app: coaches set up a workout on the computer and a phone runs it full screen. | TypeScript · Next.js · PostgreSQL |
 | [Academic scheduler](https://github.com/marcsanz-dev/Academic-scheduler-csp) | Timetable generator using constraint satisfaction with Branch & Bound and heuristic search. | Python |
-| [FitApp](https://github.com/marcsanz-dev/FitApp-Clean-Architecture) | Android app built in a team with Clean Architecture + MVVM. | Java · Android |
 
 ### Tech stack
 
