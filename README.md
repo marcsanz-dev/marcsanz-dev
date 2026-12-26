@@ -3,8 +3,7 @@
 Final-year **Computer Engineering** student at the **Universitat de Barcelona** (GPA 8.08/10), focused on **machine learning and algorithms**.
 
 - 🎓 **Bachelor's thesis:** a generic constraint-satisfaction (CSP) engine in Rust for 3D procedural generation (backtracking, AC-3, MRV).
-- 🧱 **Minecraft mods:** 13 published, **110k+ downloads** on CurseForge & Modrinth.
-- 🔍 **Open to:** a 480-hour curricular internship in ML / AI / algorithms from January–February 2027 (Barcelona, hybrid or remote).
+- 🧱 **Minecraft mods:** 13 published, **215k+ downloads** on CurseForge & Modrinth.
 
 ### Featured projects
 
