@@ -31,4 +31,4 @@ Final-year **Computer Engineering** student at the **Universitat de Barcelona** 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ---
-📫 [LinkedIn](https://www.linkedin.com/in/marc-sanz-parre%C3%B1o-9b60352ab/) · marcsanzp@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/marc-sanz-parreno/) · marcsanzp@gmail.com
